@@ -548,11 +548,7 @@ p:last-child {
 }
 
 #extras > .blogroll {
-  flex: 1 1 34em;
-}
-
-#extras > .colophon {
-  flex: 0 1 13em;
+  flex: 1 1 auto;
 }
 
 #extras h2 {
@@ -575,10 +571,6 @@ p:last-child {
   flex: 0 0 33.333%;
   padding-right: 0.75em;
   line-height: 1.9;
-}
-
-#extras .colophon li {
-  line-height: 1.8;
 }
 
 .extras-note {
@@ -804,8 +796,7 @@ p:last-child {
     flex-direction: column;
   }
 
-  #extras > .blogroll,
-  #extras > .colophon {
+  #extras > .blogroll {
     flex: 1 1 auto;
   }
 
