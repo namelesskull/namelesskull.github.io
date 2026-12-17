@@ -5,16 +5,11 @@
   var GUESTBOOK_KEY = "namelesskull_guestbook_v1";
 
   function renderCounter(total) {
-    var container = document.getElementById("counter");
+    var container = document.getElementById("counter-number");
     if (!container) return;
     var digits = String(total).padStart(6, "0").slice(-6);
-    container.textContent = "";
-    digits.split("").forEach(function (digit) {
-      var span = document.createElement("span");
-      span.textContent = digit;
-      container.appendChild(span);
-    });
-    container.setAttribute("aria-label", "You are visitor number " + total);
+    container.textContent = digits;
+    container.setAttribute("aria-label", "Visitor number " + total + " (allegedly)");
   }
 
   function bumpCounter() {

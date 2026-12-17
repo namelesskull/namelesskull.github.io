@@ -3,261 +3,226 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Khaqul Huda ★ Homepage (Best Viewed in 1996)</title>
-  <meta name="description" content="Personal homepage of Khaqul Huda (namelesskull) — programmer, Arch Linux enthusiast, and reluctant Vim apologist. A 90s web page with kernel.org-grade sarcasm. Provided AS IS, without warranty of any kind.">
+  <title>The Khaqul Huda Archives</title>
+  <meta name="description" content="Homepage of Khaqul Huda (namelesskull) — programmer, Arch Linux user, and reluctant Vim apologist. Provided AS IS, without warranty of any kind.">
   <meta name="author" content="Khaqul Huda">
-  <meta property="og:title" content="Khaqul Huda ★ Homepage (Best Viewed in 1996)">
-  <meta property="og:description" content="i write code not tragedies — a retro homepage with no warranty expressed or implied.">
+  <meta property="og:title" content="The Khaqul Huda Archives">
+  <meta property="og:description" content="i write code not tragedies — a personal homepage with no warranty expressed or implied.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%80%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="skull.svg">
   <link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
-  <div class="page">
+<body id="index" class="home">
 
-    <header class="site-header">
-      <p class="kicker">★ Welcome to my corner of cyberspace — no warranty expressed or implied ★</p>
-      <h1 class="site-title">KHAQUL HUDA</h1>
-      <p class="site-sub">~ i write code not tragedies ~</p>
-      <p class="site-meta">📍 Indonesia · UTC+7 · 💻 Arch Linux (btw) · ⌨️ Neovim (btw)</p>
-    </header>
+  <header id="banner" class="body">
+    <div id="tux-gear"></div>
+    <h1><a href="#about">The Khaqul Huda Archives</a></h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#setup">Setup</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#guestbook">Guestbook</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker__track">
-        &gt;&gt;&gt; THANK YOU FOR VISITING MY HOMEPAGE!!! PLEASE SIGN THE GUESTBOOK — IT IS THE ONLY THING HERE THAT WORKS!!! &gt;&gt;&gt; BEST VIEWED WITH NETSCAPE NAVIGATOR 4.0 AT 800x600, LIKE THE KERNEL GODS INTENDED &gt;&gt;&gt; I USE ARCH BTW · I USE VIM BTW · I UNDERSTAND MEMORY BTW &gt;&gt;&gt; LAST UPDATED: DECEMBER 17, 2026 — UNLIKE YOUR KERNEL &lt;&lt;&lt;
+  <header id="mobile-banner" class="body">
+    <div id="mobile-tux-gear"></div>
+    <h1 class="mobile-site-title"><a href="#about">The Khaqul Huda Archives</a></h1>
+    <input type="checkbox" id="mobile-nav-toggle" class="mobile-nav-checkbox" aria-label="Navigation menu">
+    <label for="mobile-nav-toggle" class="hamburger-btn" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2C1D00" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </label>
+    <label for="mobile-nav-toggle" class="nav-overlay" aria-hidden="true"></label>
+    <nav id="mobile-drawer" aria-label="Mobile navigation">
+      <label for="mobile-nav-toggle" class="close-btn" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2C1D00" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </label>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#setup">Setup</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#guestbook">Guestbook</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div id="drawer-skull"></div>
+    </nav>
+  </header>
+
+  <aside id="featured" class="body">
+    <article>
+      <h2 class="section-title" id="about">Good day, I am Khaqul.</h2>
+      <p>Welcome to my homepage, carefully preserved in amber from an era when men were men and HTML was valid. I am <strong>Khaqul Huda</strong>, known on the internet as <strong>namelesskull</strong> &mdash; a programmer from Indonesia who enjoys poking at systems, writing code, and occasionally shipping things that work by accident.</p>
+      <p>Put simply: <em>just a guy who knows how to code (with or without an LLM)</em>. The LLM part is not a bug; it is a feature flag.</p>
+
+      <div class="top-widgets">
+        <table id="protocols">
+          <tr><th scope="col">Field</th><th scope="col">Value</th></tr>
+          <tr><td><a href="#about">Name</a></td><td>Khaqul Huda</td></tr>
+          <tr><td><a href="https://github.com/namelesskull" target="_blank" rel="noopener noreferrer">Alias</a></td><td>namelesskull</td></tr>
+          <tr><td><a href="#setup">System</a></td><td>Arch Linux (btw)</td></tr>
+          <tr><td><a href="#setup">Editor</a></td><td>Neovim (btw)</td></tr>
+          <tr><td><a href="#contact">Timezone</a></td><td>UTC+7, Indonesia</td></tr>
+          <tr><td><a href="#about">Motto</a></td><td>i write code not tragedies</td></tr>
+        </table>
+
+        <table id="latest">
+          <tr><td colspan="2" id="latest_label"><strong>Visitor Number</strong></td></tr>
+          <tr>
+            <td id="latest_link"><a href="#guestbook" id="counter-number" title="Visitor number">019961</a></td>
+            <td id="latest_button"><a href="#guestbook">[ sign ]</a></td>
+          </tr>
+          <tr><td colspan="2" id="latest_note">allegedly. the guestbook is the only thing here that works.</td></tr>
+        </table>
       </div>
+
+      <h2 class="section-title" id="projects">Projects of Dubious Necessity</h2>
+      <p class="section-note">A few things I have shipped. The other repositories are a graveyard of good intentions; visit them at your own risk.</p>
+      <div class="table-scroll">
+        <table id="releases">
+          <thead>
+            <tr>
+              <th scope="col">Kind</th>
+              <th scope="col">Project</th>
+              <th scope="col">Language</th>
+              <th scope="col">Description</th>
+              <th scope="col">Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>plugin:</td>
+              <td><strong><a href="https://github.com/namelesskull/motionflow.nvim" target="_blank" rel="noopener noreferrer">motionflow.nvim</a></strong></td>
+              <td>Lua</td>
+              <td>A Neovim plugin for smoother motions. Yes, the world needed another one. You are welcome.</td>
+              <td>[<a href="https://github.com/namelesskull/motionflow.nvim" target="_blank" rel="noopener noreferrer">repo</a>]</td>
+            </tr>
+            <tr>
+              <td>tool:</td>
+              <td><strong><a href="https://github.com/namelesskull/polybar-pacman" target="_blank" rel="noopener noreferrer">polybar-pacman</a></strong></td>
+              <td>C</td>
+              <td>Summons pacman into your polybar. No sacrifices required, though it will happily eat your RAM.</td>
+              <td>[<a href="https://github.com/namelesskull/polybar-pacman" target="_blank" rel="noopener noreferrer">repo</a>]</td>
+            </tr>
+            <tr>
+              <td>example:</td>
+              <td><strong><a href="https://github.com/namelesskull/simple-google-oauth" target="_blank" rel="noopener noreferrer">simple-google-oauth</a></strong></td>
+              <td>JavaScript</td>
+              <td>Google OAuth 2.0 with Express, no Passport. For when you want authentication without adopting an entire framework's belief system.</td>
+              <td>[<a href="https://github.com/namelesskull/simple-google-oauth" target="_blank" rel="noopener noreferrer">repo</a>]</td>
+            </tr>
+            <tr>
+              <td>template:</td>
+              <td><strong><a href="https://github.com/namelesskull/express-boilerplated" target="_blank" rel="noopener noreferrer">express-boilerplated</a></strong></td>
+              <td>TypeScript</td>
+              <td>An Express boilerplate. Works on my machine; your machine is your own problem.</td>
+              <td>[<a href="https://github.com/namelesskull/express-boilerplated" target="_blank" rel="noopener noreferrer">repo</a>]</td>
+            </tr>
+            <tr>
+              <td>experiment:</td>
+              <td><strong><a href="https://github.com/namelesskull/asepbensin" target="_blank" rel="noopener noreferrer">asepbensin</a></strong></td>
+              <td>HTML</td>
+              <td>A web experiment called asepbensin. Exactly as serious as the name suggests.</td>
+              <td>[<a href="https://github.com/namelesskull/asepbensin" target="_blank" rel="noopener noreferrer">repo</a>]</td>
+            </tr>
+            <tr>
+              <td>website:</td>
+              <td><strong><a href="https://github.com/namelesskull/asepbens.in" target="_blank" rel="noopener noreferrer">asepbens.in</a></strong></td>
+              <td>TypeScript</td>
+              <td>Source code for my actual website. Yes, I maintain two websites. No, I will not be taking questions.</td>
+              <td>[<a href="https://github.com/namelesskull/asepbens.in" target="_blank" rel="noopener noreferrer">repo</a>]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="more-link"><a href="https://github.com/namelesskull?tab=repositories" target="_blank" rel="noopener noreferrer">All 44 repositories</a> &mdash; for the terminally curious.</p>
+    </article>
+  </aside>
+
+  <section id="content" class="body">
+    <h2 class="section-title" id="setup">The Setup &amp; Daily Weapons</h2>
+    <p class="section-note">Hardware is temporary. Dotfiles are forever.</p>
+    <div class="table-scroll">
+      <table class="spec-table">
+        <thead>
+          <tr><th scope="col">Component</th><th scope="col">My Choice</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Operating System</td><td>Arch Linux (btw)</td></tr>
+          <tr><td>Editor</td><td>Neovim &mdash; configured in Lua, because XML was a mistake and Vimscript was a warning</td></tr>
+          <tr><td>Terminal</td><td>Kitty</td></tr>
+          <tr><td>Window Manager</td><td>i3 &mdash; tiling, because dragging windows is for people with spare time</td></tr>
+          <tr><td>Status Bar</td><td>Polybar (+ polybar-pacman, as is tradition)</td></tr>
+          <tr><td>Shell &amp; Dotfiles</td><td>rest-dotfiles</td></tr>
+          <tr><td>Languages</td><td>TypeScript, Lua, C, Rust, Shell</td></tr>
+          <tr><td>Memory</td><td>Understood. The allocator and I have an arrangement.</td></tr>
+        </tbody>
+      </table>
     </div>
 
-    <div class="layout">
-      <aside class="sidebar" aria-label="Sidebar">
-        <section class="win">
-          <div class="win__bar"><span>📁 MAIN MENU</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body">
-            <nav class="menu" aria-label="Main navigation">
-              <a href="#about">🏠 Home</a>
-              <a href="#setup">🛠️ The Setup</a>
-              <a href="#projects">📦 Projects</a>
-              <a href="#guestbook">📖 Guestbook</a>
-              <a href="#contact">✉️ Contact</a>
-            </nav>
-          </div>
-        </section>
+    <h2 class="section-title">Fun Facts (AS IS)</h2>
+    <ul class="facts">
+      <li>I use <strong>Arch Linux</strong>, btw. The "btw" is load-bearing.</li>
+      <li>I use <strong>Vim</strong>, btw. Neovim, technically &mdash; the fork won, and I will die on this hill.</li>
+      <li>I <strong>understand memory</strong>, btw. Both the physical kind and the kind you leak.</li>
+      <li>I like old-school web design, as evidenced by the fact that this page is mostly tables. Several modern best practices were harmed in the making of this page.</li>
+      <li>My timezone is <strong>UTC+7</strong>. Send patches whenever; sleep is a scheduler optimization I have not merged yet.</li>
+      <li>I read documentation. All of it. Including the parts you skipped.</li>
+    </ul>
 
-        <section class="win">
-          <div class="win__bar"><span>👁️ VISITORS</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body counter-wrap">
-            <p class="counter-label">You are visitor number (allegedly):</p>
-            <div class="counter" id="counter" role="img" aria-label="Visitor counter"><span>0</span><span>1</span><span>9</span><span>9</span><span>6</span><span>0</span></div>
-            <p class="counter-note blink">🔴 1 person online (that would be you)</p>
-          </div>
-        </section>
+    <blockquote class="quote">
+      "i write code not tragedies"
+      <footer>&mdash; Khaqul Huda, probably</footer>
+    </blockquote>
+  </section>
 
-        <section class="win">
-          <div class="win__bar"><span>🚧 STATUS</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body center">
-            <p class="construction blink">⚠️ UNDER CONSTRUCTION ⚠️</p>
-            <p class="small">This page has been under construction since 1996. Patches are welcome; complaints go to /dev/null.</p>
-          </div>
-        </section>
+  <section id="guestbook-panel" class="body">
+    <h2 class="section-title" id="guestbook">The Guestbook</h2>
+    <p class="section-note">Leave a trace if you must. Entries live in your browser's localStorage, so you are signing a guestbook that only you can read. Deeply on-brand for the modern web.</p>
+    <form class="guestbook-form" id="guestbook-form">
+      <label for="gb-name">Name (aliases accepted, we don't verify):</label>
+      <input id="gb-name" name="name" type="text" maxlength="30" placeholder="e.g. Anonymous Coward" autocomplete="name" required>
+      <label for="gb-message">Message (up to 280 chars, be civil):</label>
+      <textarea id="gb-message" name="message" rows="3" maxlength="280" placeholder="Compose your retro message here..." required></textarea>
+      <button type="submit">Sign the guestbook</button>
+    </form>
+    <ul class="guestbook-list" id="guestbook-list" aria-live="polite"></ul>
+  </section>
 
-        <section class="win">
-          <div class="win__bar"><span>🎖️ BADGES</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body">
-            <div class="badges">
-              <span class="badge badge--arch">ARCH<br>LINUX</span>
-              <span class="badge badge--vim">VIM<br>INSIDE</span>
-              <span class="badge badge--neovim">NEOVIM<br>POWERED</span>
-              <span class="badge badge--viewed">BEST VIEWED<br>800×600</span>
-              <span class="badge badge--notepad">MADE WITH<br>NOTEPAD</span>
-              <span class="badge badge--human">LLM<br>FRIENDLY</span>
-              <span class="badge badge--neurons">POWERED BY<br>NEURONS</span>
-              <span class="badge badge--frames">NO<br>FRAMES</span>
-            </div>
-          </div>
-        </section>
-      </aside>
-
-      <main>
-        <article class="win" id="about">
-          <div class="win__bar"><span>📄 about_me.txt — Notepad (unsaved)</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body">
-            <div class="intro">
-              <div class="avatar" aria-hidden="true">
-                <svg viewBox="0 0 12 9" shape-rendering="crispEdges">
-                  <rect x="2" y="0" width="8" height="1"/>
-                  <rect x="1" y="1" width="10" height="1"/>
-                  <rect x="0" y="2" width="12" height="1"/>
-                  <rect x="0" y="3" width="2" height="1"/>
-                  <rect x="4" y="3" width="4" height="1"/>
-                  <rect x="10" y="3" width="2" height="1"/>
-                  <rect x="0" y="4" width="2" height="1"/>
-                  <rect x="4" y="4" width="4" height="1"/>
-                  <rect x="10" y="4" width="2" height="1"/>
-                  <rect x="0" y="5" width="12" height="1"/>
-                  <rect x="2" y="6" width="8" height="1"/>
-                  <rect x="2" y="7" width="2" height="1"/>
-                  <rect x="5" y="7" width="2" height="1"/>
-                  <rect x="8" y="7" width="2" height="1"/>
-                  <rect x="2" y="8" width="2" height="1"/>
-                  <rect x="5" y="8" width="2" height="1"/>
-                  <rect x="8" y="8" width="2" height="1"/>
-                </svg>
-              </div>
-              <div class="intro__text">
-                <h2 class="sec-title">Good day, I am Khaqul.</h2>
-                <p>Welcome to my homepage, carefully preserved in amber from an era when men were men and HTML was valid. I am <strong>Khaqul Huda</strong>, known on the internet as <strong>namelesskull</strong> — a programmer from Indonesia who enjoys poking at systems, writing code, and occasionally shipping things that work by accident.</p>
-                <p>Put simply: <em>just a guy who knows how to code (with or without an LLM)</em>. The LLM part is not a bug; it is a feature flag.</p>
-              </div>
-            </div>
-
-            <div class="win win--inner">
-              <div class="win__bar win__bar--alt"><span>✅ FUN FACTS (AS IS)</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-              <div class="win__body">
-                <ul class="facts">
-                  <li>I use <strong>Arch Linux</strong>, btw. The "btw" is load-bearing.</li>
-                  <li>I use <strong>Vim</strong>, btw. Neovim, technically — the fork won, and I will die on this hill.</li>
-                  <li>I <strong>understand memory</strong>, btw. Both the physical kind and the kind you leak.</li>
-                  <li>I like old-school web design, as evidenced by everything you see here. Several modern best practices were harmed in the making of this page.</li>
-                  <li>My timezone is <strong>UTC+7</strong>. Send patches whenever; sleep is a scheduler optimization I have not merged yet.</li>
-                  <li>I read documentation. All of it. Including the parts you skipped.</li>
-                </ul>
-              </div>
-            </div>
-
-            <blockquote class="quote">
-              "i write code not tragedies"
-              <cite>— Khaqul Huda, probably</cite>
-            </blockquote>
-          </div>
-        </article>
-
-        <article class="win" id="setup">
-          <div class="win__bar"><span>🛠️ setup.exe — The Environment</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body">
-            <h2 class="sec-title">The Setup &amp; Daily Weapons</h2>
-            <p class="small">Hardware is temporary. Dotfiles are forever.</p>
-            <div class="table-wrap">
-              <table class="spec-table">
-                <thead>
-                  <tr><th scope="col">Component</th><th scope="col">My Choice</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td>Operating System</td><td>Arch Linux (btw)</td></tr>
-                  <tr><td>Editor</td><td>Neovim — configured in Lua, because XML was a mistake and Vimscript was a warning</td></tr>
-                  <tr><td>Terminal</td><td>Kitty</td></tr>
-                  <tr><td>Window Manager</td><td>i3 — tiling, because dragging windows is for people with spare time</td></tr>
-                  <tr><td>Status Bar</td><td>Polybar (+ polybar-pacman, as is tradition)</td></tr>
-                  <tr><td>Shell &amp; Dotfiles</td><td>rest-dotfiles</td></tr>
-                  <tr><td>Languages</td><td>TypeScript, Lua, C, Rust, Shell</td></tr>
-                  <tr><td>Memory</td><td>Understood. The allocator and I have an arrangement.</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </article>
-
-        <article class="win" id="projects">
-          <div class="win__bar"><span>📦 projects.zip — Selected Works</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body">
-            <h2 class="sec-title">Projects of Dubious Necessity</h2>
-            <p class="small">A few things I have shipped. The other repositories are a graveyard of good intentions; visit them at your own risk.</p>
-            <ul class="projects">
-              <li>
-                <a href="https://github.com/namelesskull/motionflow.nvim" target="_blank" rel="noopener noreferrer">motionflow.nvim</a>
-                <span class="tag tag--lua">Lua</span>
-                <p>A Neovim plugin for smoother motions. Yes, the world needed another one. You are welcome.</p>
-              </li>
-              <li>
-                <a href="https://github.com/namelesskull/polybar-pacman" target="_blank" rel="noopener noreferrer">polybar-pacman</a>
-                <span class="tag tag--c">C</span>
-                <p>Summons pacman into your polybar. No sacrifices required, though it will happily eat your RAM.</p>
-              </li>
-              <li>
-                <a href="https://github.com/namelesskull/simple-google-oauth" target="_blank" rel="noopener noreferrer">simple-google-oauth</a>
-                <span class="tag tag--js">JavaScript</span>
-                <p>Google OAuth 2.0 with Express, no Passport. For when you want authentication without adopting an entire framework's belief system.</p>
-              </li>
-              <li>
-                <a href="https://github.com/namelesskull/express-boilerplated" target="_blank" rel="noopener noreferrer">express-boilerplated</a>
-                <span class="tag tag--ts">TypeScript</span>
-                <p>An Express boilerplate. Works on my machine; your machine is your own problem.</p>
-              </li>
-              <li>
-                <a href="https://github.com/namelesskull/asepbensin" target="_blank" rel="noopener noreferrer">asepbensin</a>
-                <span class="tag tag--html">HTML</span>
-                <p>A web experiment called asepbensin. Exactly as serious as the name suggests.</p>
-              </li>
-              <li>
-                <a href="https://github.com/namelesskull/asepbens.in" target="_blank" rel="noopener noreferrer">asepbens.in</a>
-                <span class="tag tag--ts">TypeScript</span>
-                <p>Source code for my actual website. Yes, I maintain two websites. No, I will not be taking questions.</p>
-              </li>
-            </ul>
-            <p class="center">
-              <a class="big-link" href="https://github.com/namelesskull?tab=repositories" target="_blank" rel="noopener noreferrer">➡️ All 44 repositories — for the terminally curious ⬅️</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="win" id="guestbook">
-          <div class="win__bar"><span>📖 guestbook.htm — Sign Here</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body">
-            <h2 class="sec-title">The Guestbook</h2>
-            <p class="small">Leave a trace if you must. Entries live in your browser's localStorage, so you are signing a guestbook that only you can read. Deeply on-brand for the modern web.</p>
-            <form class="guestbook-form" id="guestbook-form">
-              <label for="gb-name">Name (aliases accepted, we don't verify):</label>
-              <input id="gb-name" name="name" type="text" maxlength="30" placeholder="e.g. Anonymous Coward" autocomplete="name" required>
-              <label for="gb-message">Message (up to 280 chars, be civil):</label>
-              <textarea id="gb-message" name="message" rows="3" maxlength="280" placeholder="Compose your retro message here..." required></textarea>
-              <button type="submit">📨 Sign the guestbook!</button>
-            </form>
-            <ul class="guestbook-list" id="guestbook-list" aria-live="polite"></ul>
-          </div>
-        </article>
-
-        <article class="win" id="contact">
-          <div class="win__bar"><span>✉️ contact.txt — Reach Out</span><span class="win__btns" aria-hidden="true">_ □ ×</span></div>
-          <div class="win__body">
-            <h2 class="sec-title">Contact &amp; Links</h2>
-            <ul class="contact-list">
-              <li>
-                <span class="contact-label">GitHub</span>
-                <a href="https://github.com/namelesskull" target="_blank" rel="noopener noreferrer">github.com/namelesskull</a>
-              </li>
-              <li>
-                <span class="contact-label">LinkedIn</span>
-                <a href="https://www.linkedin.com/in/khaqul-huda/" target="_blank" rel="noopener noreferrer">linkedin.com/in/khaqul-huda</a>
-              </li>
-              <li>
-                <span class="contact-label">Instagram</span>
-                <a href="https://www.instagram.com/khaqulhudaa_/" target="_blank" rel="noopener noreferrer">@khaqulhudaa_</a>
-              </li>
-              <li>
-                <span class="contact-label">Website</span>
-                <a href="https://asepbens.in" target="_blank" rel="noopener noreferrer">asepbens.in</a>
-              </li>
-              <li>
-                <span class="contact-label">Email</span>
-                <a href="mailto:khaqulhudaa@gmail.com">khaqulhudaa@gmail.com</a>
-              </li>
-            </ul>
-            <p class="small">Reach out about Arch, Vim, memory management, or old web design. I reply from UTC+7, which is a polite way of saying "eventually".</p>
-          </div>
-        </article>
-      </main>
+  <section id="extras" class="body">
+    <div class="blogroll" id="contact">
+      <h2>Other resources</h2>
+      <ul>
+        <li><a href="https://github.com/namelesskull" target="_blank" rel="noopener noreferrer">GitHub profile</a></li>
+        <li><a href="https://github.com/namelesskull?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories</a></li>
+        <li><a href="https://www.linkedin.com/in/khaqul-huda/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/khaqulhudaa_/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://asepbens.in" target="_blank" rel="noopener noreferrer">asepbens.in</a></li>
+        <li><a href="mailto:khaqulhudaa@gmail.com">Email</a></li>
+      </ul>
+      <p class="extras-note">Reach out about Arch, Vim, memory management, or old web design. I reply from UTC+7, which is a polite way of saying "eventually".</p>
     </div>
+    <div class="colophon">
+      <h2>Colophon</h2>
+      <ul>
+        <li>Hand-written HTML</li>
+        <li>No frameworks, no build step</li>
+        <li>No cookies, no analytics</li>
+        <li>One stylesheet, one script</li>
+        <li>Fonts: Oswald and Oxygen</li>
+      </ul>
+    </div>
+  </section>
 
-    <footer class="site-footer">
-      <nav class="webring" aria-label="Old-school webring">
-        <a href="https://info.cern.ch/" target="_blank" rel="noopener noreferrer">&lt;&lt; Previous</a>
-        <a href="https://web.archive.org/" target="_blank" rel="noopener noreferrer">🏠 Random</a>
-        <a href="https://www.spacejam.com/1996/" target="_blank" rel="noopener noreferrer">Next &gt;&gt;</a>
-      </nav>
-      <p>© 1996–2026 Khaqul Huda. Provided "AS IS", without warranty of any kind — including merchantability, fitness for a particular purpose, and good web design. If it breaks, you get to keep both pieces.</p>
-      <p class="small">Best viewed with Netscape Navigator 4.0 at 800×600 · No cookies, no analytics, no tracking · If you are reading this in 2026, please send help (or patches).</p>
-    </footer>
+  <footer id="contentinfo" class="body">
+    <address class="vcard body">
+      This site is operated by Khaqul Huda, a wholly unincorporated entity, with support from no sponsors whatsoever. Provided "AS IS", without warranty of any kind &mdash; including merchantability, fitness for a particular purpose, and good web design. If it breaks, you get to keep both pieces.
+    </address>
+    <p class="colophon-line">&copy; 1996&ndash;2026 Khaqul Huda &middot; Best viewed with Netscape Navigator 4.0 at 800x600 &middot; No cookies, no analytics, no tracking &middot; If you are reading this in 2026, please send help (or patches).</p>
+  </footer>
 
-  </div>
   <script src="script.js"></script>
 </body>
 </html>
